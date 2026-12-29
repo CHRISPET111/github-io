@@ -3,213 +3,224 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Christina Peters | AI Consulting and Data Science</title>
-  <meta name="description" content="Christina Peters: 5+ years in consulting and customer AI services. Data science, RAG, LLM workflows and data products. Based in Stuttgart, Germany." />
+  <title>Christina Peters | AI Solution Architect</title>
+  <meta name="description" content="Christina Peters, AI Solution Architect in Stuttgart. Customer requirements to production data pipelines and AI agents. Data engineering, MLOps, Python, Azure and AWS." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-badge.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- HEADER -->
   <header class="site-header">
-    <div class="logo">UNCODED AI</div>
-    <nav class="nav-links">
-      <a href="#slide-1">Home</a>
-      <a href="#slide-2">Projects</a>
-      <a href="#slide-3">Services</a>
-      <a href="#slide-4">YouTube</a>
-      <a href="#slide-5">Contact</a>
+    <a class="brand" href="#top"><img src="assets/logo-badge.svg" alt="" width="34" height="34" /><span>Christina Peters</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#impact">Impact</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#youtube">YouTube</a>
+      <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </header>
 
-  <!-- DOT NAV (filled by script) -->
-  <div class="dots-nav" id="dots"></div>
+  <main id="top">
 
-  <!-- SLIDE 1: HERO -->
-  <section class="slide" id="slide-1">
-    <div class="hero-content">
-      <div class="intro">
-        <h1>Hi, I'm <span class="highlight">Christina Peters</span></h1>
-        <div class="typewriter" id="typewriter"></div>
-        <p class="lead">
-          I have <strong>5+ years of experience in consulting and customer AI services</strong>:
-          working with customers to turn messy data and unclear needs into working AI and data solutions.
-        </p>
-        <p>
-          My background is in Biotechnology and Finance. I build data-driven solutions with statistics and
-          machine learning, and I like making them understandable for people who are not technical.
-        </p>
-        <div class="stats">
-          <div><b>5+</b><span>years in consulting and customer AI services</span></div>
-          <div><b>4</b><span>public projects below, with code</span></div>
-          <div><b>Stuttgart</b><span>Germany</span></div>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow">AI Solution Architect · Stuttgart, Germany</p>
+          <h1>From customer problem to <span class="accent">production AI</span>.</h1>
+          <p class="lead">
+            I turn unclear business needs into working data pipelines and AI tools.
+            Over three years in data engineering and applied AI, including hands-on MLOps,
+            on top of a background in sustainability and food science: 5+ years of professional work in total.
+          </p>
+          <div class="facts">
+            <span>German permanent residency</span><span>English fluent</span><span>German B2</span>
+          </div>
+          <div class="cta">
+            <a class="btn solid" href="#projects">See my work</a>
+            <a class="btn ghost" href="mailto:christina.peters111@gmail.com">Email me</a>
+          </div>
         </div>
-        <div class="skills-list">
-          <span>Python</span><span>SQL (PostgreSQL, MySQL, Oracle)</span><span>AWS</span>
-          <span>LLMs and RAG</span><span>Power BI</span><span>Git</span>
-          <span>HTML / CSS / JavaScript</span>
-        </div>
-        <div class="cta">
-          <a class="repo-link solid" href="#slide-2">See my projects</a>
-          <a class="repo-link" href="mailto:christina.peters111@gmail.com">Email me</a>
+        <div class="hero-photo reveal">
+          <img src="assets/christina.png" alt="Portrait of Christina Peters" />
         </div>
       </div>
-      <div class="profile-pic">
-        <img src="assets/christina.png" alt="Portrait of Christina Peters" />
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SLIDE 2: PROJECTS -->
-  <section class="slide" id="slide-2">
-    <h2 class="section-title">Projects</h2>
-    <p class="section-sub">Each project shows why I built it and what it is made of. All code is on GitHub.</p>
-    <div class="projects">
-
-      <article class="project featured">
-        <span class="badge">Featured</span>
-        <h3>ReadyHire: company background check for job seekers</h3>
-        <p>Paste a job ad and ReadyHire checks the company: headcount trend, funding, hires and leavers by role, and the working language. It ranks the likely reasons for hiring and gives a 1 to 5 hiring-urgency score with the evidence behind it. It also scores your CV fit, suggests who to contact with draft notes, and builds an interview-prep PDF.</p>
-        <h4>Why it matters</h4>
-        <p>Job seekers decide with almost no information about the company. The hard part is not the data but the judgement: ReadyHire shows its evidence and confidence, says "can't tell" instead of guessing, and shows departures only as counts, never as named people. That is how I approach customer AI work: useful, explainable and responsible with data.</p>
-        <h4>Technical details</h4>
-        <div class="tags">
-          <span>TypeScript</span><span>Next.js 15</span><span>React 19</span><span>Modular monolith</span>
-          <span>Provider interface (demo / Crustdata API)</span><span>Claude tool-calling copilot</span>
-          <span>pdf-lib</span><span>PostgreSQL schema (Supabase)</span><span>26 automated tests</span>
+    <!-- IMPACT -->
+    <section class="band" id="impact">
+      <div class="container">
+        <h2 class="section-title reveal">Results I can point to</h2>
+        <div class="impact-grid">
+          <div class="impact reveal"><b>10 days</b><span>from a customer's requirements to production data pipelines</span></div>
+          <div class="impact reveal"><b>60%</b><span>better workflow efficiency within three months, from an AI tool that finds and fixes gaps in enterprise data</span></div>
+          <div class="impact reveal"><b>10M+</b><span>records collected and processed in automated Python pipelines</span></div>
+          <div class="impact reveal"><b>100,000+</b><span>documents explored in interactive Plotly dashboards</span></div>
         </div>
-        <p class="note">Status: working MVP in demo mode with invented companies. Live company data and Gmail are the next phase.</p>
-        <div class="links">
-          <a class="repo-link solid" href="https://github.com/CHRISPET111/readyhire" target="_blank" rel="noopener">View on GitHub</a>
-          <a class="repo-link" href="https://github.com/CHRISPET111/readyhire/blob/main/docs/media/ReadyHire-how-it-works.mp4" target="_blank" rel="noopener">Watch the walkthrough</a>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal">Experience</h2>
+        <ol class="timeline">
+
+          <li class="reveal">
+            <div class="when">2026</div>
+            <div class="what">
+              <h3>Solution Architect <span class="at">Recyda GmbH, Stuttgart</span></h3>
+              <ul>
+                <li>Translated a food-production customer's requirements into production data pipelines and delivered them in 10 days.</li>
+                <li>Built an AI tool that identifies and resolves gaps in enterprise data, improving workflow efficiency by 60% within three months.</li>
+                <li>Improved bulk data analysis for a global consumer-goods company to find missing information across large datasets, and used AI agents to help another large consumer-goods company explore its data.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="reveal">
+            <div class="when">Jan 2023 – Jul 2025</div>
+            <div class="what">
+              <h3>Data Scientist <span class="at">VCG.AI, Stuttgart</span></h3>
+              <ul>
+                <li>Helped deploy pattern recognition models with Docker and CI/CD pipelines. Automated inference on new data, monitored model performance and retrained models as new data arrived.</li>
+                <li>Built Python pipelines that collect and process more than 10 million records, with automated PDF reporting.</li>
+                <li>Developed pipelines that group patents and generate summaries with BART and T5, and built interactive Plotly dashboards for more than 100,000 documents.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="reveal">
+            <div class="when">Nov 2025 – present</div>
+            <div class="what">
+              <h3>Volunteer Mentor <span class="at">DeepTech Collective</span></h3>
+              <ul>
+                <li>Guide teams of two to five through API setup and integration with n8n and Flowise.</li>
+                <li>Helped a team with no coding experience restart a stalled book-summarisation project by breaking the workflow into small tasks and showing how to connect the tools.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="reveal">
+            <div class="when">Education</div>
+            <div class="what">
+              <h3>Master in Bioeconomy <span class="at">University of Hohenheim · DAAD scholar</span></h3>
+              <ul>
+                <li>Thesis on PID sensor code optimisation, sensor data integration and analysis.</li>
+                <li>Certifications: Agentic AI Engineering, Stanford Machine Learning, IBM Data Science, W3Schools SQL.</li>
+              </ul>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="band" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <p class="section-sub reveal">Each one shows why I built it and what it is made of. Code is on GitHub.</p>
+        <div class="projects">
+
+          <article class="project featured reveal">
+            <span class="badge">Featured</span>
+            <h3>ReadyHire: company background check for job seekers</h3>
+            <p>Paste a job ad and ReadyHire checks the company: headcount trend, funding, hires and leavers by role, and working language. It ranks the likely reasons for hiring, gives a 1 to 5 hiring-urgency score with the evidence behind it, scores your CV fit, suggests who to contact with draft notes, and builds an interview-prep PDF.</p>
+            <h4>Why it matters</h4>
+            <p>The hard part is judgement, not data. ReadyHire shows its evidence and confidence, says "can't tell" instead of guessing, and reports departures only as counts, never as named people. It is the way I approach customer AI work: useful, explainable and careful with data.</p>
+            <h4>Technical details</h4>
+            <div class="tags"><span>TypeScript</span><span>Next.js 15</span><span>React 19</span><span>Modular monolith</span><span>Provider interface (demo and live data)</span><span>Claude tool-calling copilot</span><span>PostgreSQL schema (Supabase)</span><span>26 automated tests</span></div>
+            <p class="note">Status: working MVP in demo mode with invented companies. Live data and Gmail come next.</p>
+            <div class="links">
+              <a class="btn solid" href="https://github.com/CHRISPET111/readyhire" target="_blank" rel="noopener">View on GitHub</a>
+              <a class="btn ghost-dark" href="https://github.com/CHRISPET111/readyhire/blob/main/docs/media/ReadyHire-how-it-works.mp4" target="_blank" rel="noopener">Watch the walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <h3>Document Q&amp;A with RAG</h3>
+            <p>Reads a PDF, summarises it chunk by chunk and answers questions using only passages retrieved from the document.</p>
+            <h4>Why it matters</h4>
+            <p>Retrieval-augmented generation is the backbone of customer AI: querying contracts, reports and manuals without the model making things up.</p>
+            <h4>Technical details</h4>
+            <div class="tags"><span>Python</span><span>PyMuPDF</span><span>Sentence-Transformers</span><span>FAISS</span><span>Qwen2.5</span><span>Transformers</span></div>
+            <div class="links"><a class="btn ghost-dark" href="https://github.com/CHRISPET111/LLM-BOOK-SUMMARISATION" target="_blank" rel="noopener">View on GitHub</a></div>
+          </article>
+
+          <article class="project reveal">
+            <h3>Data Wrangling Quest</h3>
+            <p>A seven-level game that teaches data cleaning in pandas, with scored feedback on each answer.</p>
+            <h4>Why it matters</h4>
+            <p>A complete small product: API, database, interface and scoring logic. It also shows I can explain data skills clearly, which is the core of solution work.</p>
+            <h4>Technical details</h4>
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>REST API</span></div>
+            <div class="links"><a class="btn ghost-dark" href="https://github.com/CHRISPET111/data-wrangling-app" target="_blank" rel="noopener">View on GitHub</a></div>
+          </article>
+
+          <article class="project reveal">
+            <h3>Little by Little: habit-tracking app</h3>
+            <p>A mobile habit tracker with sign-in, prepared for internal testing on Google Play.</p>
+            <h4>Why it matters</h4>
+            <p>It takes an idea from design to a testable Android build, including authentication and release preparation.</p>
+            <h4>Technical details</h4>
+            <div class="tags"><span>React Native</span><span>Expo</span><span>Supabase Auth</span><span>Android builds</span></div>
+          </article>
+
         </div>
-      </article>
-
-      <article class="project">
-        <h3>Book and document Q&amp;A (RAG pipeline)</h3>
-        <p>Reads a PDF, summarises it chunk by chunk and answers questions about it in a terminal, using only passages retrieved from the document.</p>
-        <h4>Why it matters</h4>
-        <p>Retrieval-augmented generation is the backbone of many customer AI services: querying contracts, reports and manuals without the model making things up.</p>
-        <h4>Technical details</h4>
-        <div class="tags"><span>Python</span><span>PyMuPDF</span><span>Sentence-Transformers</span><span>FAISS</span><span>Qwen2.5-3B-Instruct</span><span>Hugging Face Transformers</span></div>
-        <div class="links"><a class="repo-link" href="https://github.com/CHRISPET111/LLM-BOOK-SUMMARISATION" target="_blank" rel="noopener">View on GitHub</a></div>
-      </article>
-
-      <article class="project">
-        <h3>Data Wrangling Quest</h3>
-        <p>A game with 7 levels that teaches data cleaning in pandas. Players write short answers and get scored feedback.</p>
-        <h4>Why it matters</h4>
-        <p>It is a complete small product: API, database, interface and scoring logic. It also shows that I can explain data skills to others, which is the core of consulting.</p>
-        <h4>Technical details</h4>
-        <div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>REST API</span><span>HTML / JavaScript</span></div>
-        <div class="links"><a class="repo-link" href="https://github.com/CHRISPET111/data-wrangling-app" target="_blank" rel="noopener">View on GitHub</a></div>
-      </article>
-
-      <article class="project">
-        <h3>Custom Langflow components</h3>
-        <p>Two reusable building blocks for Langflow: a key-value memory node and a node that reads nested values from JSON.</p>
-        <h4>Why it matters</h4>
-        <p>Low-code AI workflow tools let customers build quickly. Custom components fill the gaps those tools leave, which is where consulting work often lands.</p>
-        <h4>Technical details</h4>
-        <div class="tags"><span>Python</span><span>Langflow</span><span>JSON</span><span>Custom components</span></div>
-        <div class="links"><a class="repo-link" href="https://github.com/CHRISPET111/Langflow" target="_blank" rel="noopener">View on GitHub</a></div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- SLIDE 3: SERVICES -->
-  <section class="slide" id="slide-3">
-    <h2 class="section-title">Consulting and AI services</h2>
-    <p class="section-sub">What I do with customers, from first workshop to working solution.</p>
-    <div class="services-cards">
-      <div class="card">
-        <h3>AI solution design</h3>
-        <p>Understand the customer's problem, choose the right approach (LLM, RAG, classic ML or plain automation) and design a solution they can run.</p>
       </div>
-      <div class="card">
-        <h3>Customer workshops</h3>
-        <p>Run discovery sessions, translate business needs into requirements and explain technical choices in plain language.</p>
-      </div>
-      <div class="card">
-        <h3>Data science and ML</h3>
-        <p>Turn raw data into insight and dashboards. Build, train and tune predictive models for real use.</p>
-      </div>
-      <div class="card">
-        <h3>Data integration</h3>
-        <p>Connect data sources and APIs, and automate extraction of the data a project needs.</p>
-      </div>
-      <div class="card">
-        <h3>Scaling up</h3>
-        <p>Plan and deploy scalable infrastructure on AWS, Oracle and GCP.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SLIDE 4: YOUTUBE -->
-  <section class="slide" id="slide-4">
-    <h2 class="section-title">YouTube</h2>
-    <div class="yt">
-      <img src="assets/youtube.png" alt="YouTube" />
-      <h3>Uncode Your AI</h3>
-      <p>My channel, where I share what I learn about AI and data.</p>
-      <a class="repo-link solid" href="https://www.youtube.com/@uncodeyourai" target="_blank" rel="noopener">Visit the channel</a>
-    </div>
-  </section>
-
-  <!-- SLIDE 5: CONTACT -->
-  <section class="slide" id="slide-5">
-    <h2 class="section-title">Location &amp; Contact</h2>
-    <div class="contact-info">
-      <p><strong>Location:</strong></p>
-      <p>Stuttgart, Germany</p>
-      <p><strong>Reach me at:</strong></p>
-      <div class="social-links">
-        <a href="https://www.youtube.com/@uncodeyourai" target="_blank" rel="noopener" aria-label="YouTube channel">
-          <img src="assets/youtube.png" alt="YouTube" />
-        </a>
-        <a href="https://github.com/CHRISPET111" target="_blank" rel="noopener" aria-label="GitHub profile">
-          <img src="assets/github.png" alt="GitHub" />
-        </a>
-        <a href="mailto:christina.peters111@gmail.com" aria-label="Email">
-          <img src="assets/gmail.png" alt="Gmail" />
-        </a>
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Skills</h2>
+        <div class="skill-grid">
+          <div class="skill reveal"><h3>Cloud and integration</h3><div class="tags"><span>Azure</span><span>AWS</span><span>Docker</span><span>Git</span><span>FastAPI</span><span>REST APIs</span><span>Supabase</span></div></div>
+          <div class="skill reveal"><h3>Data engineering</h3><div class="tags"><span>Python</span><span>SQL</span><span>PostgreSQL</span><span>BigQuery</span><span>ETL / ELT</span></div></div>
+          <div class="skill reveal"><h3>AI and MLOps</h3><div class="tags"><span>Machine learning</span><span>MLOps</span><span>CI/CD</span><span>BART and T5</span><span>AI agents</span><span>n8n</span><span>Flowise</span><span>Plotly</span><span>Power BI</span></div></div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SCRIPTS -->
+    <!-- YOUTUBE -->
+    <section class="band dark" id="youtube">
+      <div class="container yt">
+        <img class="yt-logo reveal" src="assets/logo-badge.svg" alt="UncodeYourAI logo" width="120" height="120" />
+        <div class="reveal">
+          <h2 class="section-title left">UncodeYourAI on YouTube</h2>
+          <p>I make tutorials that explain how to build AI agents and use AI tools in software development, for career switchers and self-learners. No CS degree required.</p>
+          <a class="btn solid" href="https://www.youtube.com/@uncodeyourai" target="_blank" rel="noopener">Watch on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <h2 class="section-title reveal">Let's talk</h2>
+        <p class="reveal">Open to AI solution architect and customer-facing AI roles. Based in Stuttgart, Germany.</p>
+        <div class="social-links reveal">
+          <a href="mailto:christina.peters111@gmail.com" aria-label="Email"><img src="assets/gmail.png" alt="" /><span>Email</span></a>
+          <a href="https://github.com/CHRISPET111" target="_blank" rel="noopener" aria-label="GitHub"><img src="assets/github.png" alt="" /><span>GitHub</span></a>
+          <a href="https://www.youtube.com/@uncodeyourai" target="_blank" rel="noopener" aria-label="YouTube"><img src="assets/youtube.png" alt="" /><span>YouTube</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">© 2026 Christina Peters</footer>
+
   <script>
-    // Typewriter effect
-    const text = "AI Consultant · Data Scientist";
-    let pos = 0;
-    function typeWriter() {
-      const el = document.getElementById('typewriter');
-      if (pos < text.length) {
-        el.textContent += text.charAt(pos++);
-        setTimeout(typeWriter, 80);
-      }
-    }
-    document.addEventListener('DOMContentLoaded', typeWriter);
-
-    // Dot navigation, built from the slides. No auto-scroll, so visitors can read in peace.
-    const slides = document.querySelectorAll('.slide');
-    const dotsBox = document.getElementById('dots');
-    slides.forEach((s, i) => {
-      const d = document.createElement('div');
-      d.className = 'dot' + (i === 0 ? ' active' : '');
-      d.addEventListener('click', () => s.scrollIntoView({ behavior: 'smooth' }));
-      dotsBox.appendChild(d);
-    });
-    const dots = dotsBox.querySelectorAll('.dot');
-    window.addEventListener('scroll', () => {
-      slides.forEach((s, i) => {
-        const t = s.getBoundingClientRect().top;
-        if (t >= -window.innerHeight / 3 && t < window.innerHeight / 3) {
-          dots.forEach(d => d.classList.remove('active'));
-          dots[i].classList.add('active');
-        }
-      });
-    });
+    // Fade sections in as they scroll into view. Without JavaScript everything stays visible.
+    document.documentElement.classList.add('js');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   </script>
 </body>
 </html>
